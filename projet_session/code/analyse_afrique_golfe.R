@@ -211,3 +211,70 @@ write.csv(
 file.exists("data/traites_afrique_golfe_final.csv")
 
 dim(read.csv("data/traites_afrique_golfe_final.csv"))
+
+# 18. Répartition des traités par pays africain
+
+traites_par_afrique <- traites_reconstruits %>%
+  count(pays_afrique, sort = TRUE)
+
+print(traites_par_afrique)
+
+graphique_afrique <- ggplot(
+  traites_par_afrique,
+  aes(x = reorder(pays_afrique, n), y = n)
+) +
+  geom_col(fill = "steelblue") +
+  geom_text(aes(label = n), hjust = -0.2) +
+  coord_flip() +
+  labs(
+    title = "Répartition des traités par pays africain",
+    x = "Pays africain",
+    y = "Nombre de traités",
+    caption = "Source : CNUCED – IIA Navigator"
+  ) +
+  expand_limits(y = max(traites_par_afrique$n) + 1) +
+  theme_minimal()
+
+print(graphique_afrique)
+
+ggsave(
+  filename = "images/graphique_afrique.png",
+  plot = graphique_afrique,
+  width = 10,
+  height = 12,
+  dpi = 300
+)
+
+
+# 19. Répartition selon le statut juridique
+
+traites_par_statut <- traites_reconstruits %>%
+  count(statut, sort = TRUE)
+
+print(traites_par_statut)
+
+graphique_statut <- ggplot(
+  traites_par_statut,
+  aes(x = reorder(statut, n), y = n)
+) +
+  geom_col(fill = "steelblue") +
+  geom_text(aes(label = n), hjust = -0.2) +
+  coord_flip() +
+  labs(
+    title = "Répartition des traités selon leur statut juridique",
+    x = "Statut juridique",
+    y = "Nombre de traités",
+    caption = "Source : CNUCED – IIA Navigator"
+  ) +
+  expand_limits(y = max(traites_par_statut$n) + 5) +
+  theme_minimal()
+
+print(graphique_statut)
+
+ggsave(
+  filename = "images/graphique_statut.png",
+  plot = graphique_statut,
+  width = 10,
+  height = 6,
+  dpi = 300
+)

@@ -287,7 +287,7 @@ ggplot(traites_par_annee,
 
 ![Évolution annuelle des signatures des traités bilatéraux d'investissement entre les États du Golfe et les pays africains (1966-2025).](images/evolution_temporelle.png){width=100%}
 
-## Répartition par pays du Golfe
+
 
 **Interprétation des résultats**
 
@@ -316,6 +316,8 @@ et les pays africains.
 Toutefois, cette évolution ne permet pas, à elle
 seule, de conclure à une augmentation effective
 des flux d'investissements étrangers.
+
+## Répartition par pays du Golfe
 
 Afin d'identifier les États du Golfe les plus
 représentés dans le corpus, j'ai regroupé les
