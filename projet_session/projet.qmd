@@ -1,0 +1,664 @@
+
+---
+title: "Les accords internationaux d'investissement entre les États du Golfe et les pays africains"
+subtitle: "Une analyse exploratoire de la diplomatie économique"
+author: "Mariem Lebatt"
+date: "2026-12-11"
+lang: fr
+bibliography: references.bib
+format:
+  html:
+    toc: true
+    toc-title: "Table des matières"
+    toc-depth: 3
+    theme: cosmo
+    number-sections: true
+    code-fold: true
+    code-tools: true
+    embed-resources: true
+---
+
+# Question de recherche et hypothèse
+
+## Contexte et problématique
+Les relations économiques entre les États du Golfe et les
+pays africains constituent un champ d'étude important
+pour comprendre les transformations de la diplomatie
+économique contemporaine.
+
+Parmi les instruments juridiques qui encadrent ces
+relations figurent les traités bilatéraux
+d'investissement (TBI), qui visent notamment à établir
+un cadre de protection des investissements étrangers.
+
+Ce projet propose une analyse exploratoire de ces
+traités afin d'identifier leur évolution temporelle,
+leur répartition géographique et leur statut juridique.
+
+Cette recherche s'inscrit dans une démarche
+interdisciplinaire mobilisant la science politique
+et le droit international économique.
+
+## Revue de la littérature
+Les relations entre les États du Golfe et les pays africains suscitent un intérêt croissant dans la littérature scientifique. @Huliaras2017 mettent en évidence l'élargissement de l'influence des monarchies du Golfe dans la Corne de l'Afrique, notamment à travers le renforcement des relations commerciales, des investissements et de la coopération sécuritaire. L'ouvrage collectif dirigé par @Mason2022 approfondit cette perspective en examinant les dimensions économiques, politiques et stratégiques de ces relations.
+
+Dans le domaine du droit international économique, les traités bilatéraux d'investissement constituent des instruments d'encadrement et de protection des investissements étrangers. À travers une étude comparative des traités conclus entre la Chine et les États africains, @WonKidane2016 analyse leur évolution historique ainsi que les transformations de leurs dispositions juridiques.
+
+Toutefois, la conclusion de ces traités ne garantit pas nécessairement une augmentation des investissements directs étrangers. L'étude de @Beri2021, portant sur 48 pays africains entre 2000 et 2018, ne met pas en évidence d'effet significatif des traités ratifiés sur l'attraction des investissements étrangers. Par ailleurs, @Aniodoh2021 souligne les enjeux liés à la préservation de la souveraineté monétaire et de l'autonomie réglementaire des États d'accueil.
+
+Ces travaux permettent d'inscrire les traités d'investissement dans une perspective à la fois économique, juridique et politique. Notre recherche propose de compléter cette réflexion par une analyse exploratoire de l'évolution temporelle et de la répartition géographique des traités bilatéraux d'investissement entre les États du Golfe et les pays africains.
+
+
+## Question de recherche
+Comment les traités bilatéraux d'investissement entre
+les États du Golfe et les pays africains ont-ils évolué
+entre 1966 et 2025, et quelles tendances géographiques
+peut-on observer dans leur répartition ?
+
+## Hypothèse de recherche
+À partir de la littérature scientifique, nous formulons l'hypothèse selon laquelle la signature des traités bilatéraux d'investissement entre les États du Golfe et les pays africains s'est intensifiée depuis les années 2000. Cette évolution s'accompagnerait d'une répartition géographique inégale des traités, traduisant des dynamiques différenciées de rapprochement économique entre les deux régions.
+
+## Outils de recherche bibliographique
+Pour réaliser la revue de la littérature, j'ai mobilisé plusieurs outils numériques complémentaires permettant la recherche, l'organisation et l'intégration des références bibliographiques.
+
+**La bibliothèque de l'Université Laval**
+
+Les ressources électroniques de la bibliothèque de l'Université Laval m'ont permis d'accéder à des publications scientifiques, notamment des articles de revues et des ouvrages spécialisés portant sur les relations entre les États du Golfe et les pays africains ainsi que sur le droit international des investissements.
+
+**Mendeley Reference Manager (version Web)**
+
+J'ai utilisé la version Web de Mendeley pour centraliser et organiser les publications scientifiques téléchargées sur mon ordinateur. Afin de structurer mes recherches, j'ai créé trois collections thématiques :
+
+- Accords internationaux d'investissement ;
+- Développement économique en Afrique ;
+- Diplomatie économique et relations internationales.
+
+Cette organisation m'a permis de classer les publications selon leur pertinence thématique et de sélectionner les cinq références mobilisées dans la revue de la littérature.
+
+**BibTeX**
+
+Après avoir sélectionné les références pertinentes dans Mendeley, je les ai exportées au format BibTeX (.bib). Le fichier obtenu, nommé `references.bib`, a été placé dans le dossier du projet de recherche. Une vérification des métadonnées bibliographiques et des identifiants de citation a également été effectuée.
+
+![Organisation des références bibliographiques dans Mendeley Web.](images/mendeley.png){width=90%}
+
+**Quarto**
+
+J'ai ensuite intégré le fichier bibliographique dans mon document Quarto en ajoutant le paramètre `bibliography: references.bib` dans l'en-tête YAML. L'utilisation des identifiants de citation précédés du symbole `@` permet de générer automatiquement les citations dans le texte ainsi que la bibliographie finale.
+
+Cette démarche facilite la gestion des références, réduit les risques d'erreurs bibliographiques et contribue à la transparence et à la reproductibilité du travail de recherche.
+
+# Collecte des données
+
+## Présentation de la source de données
+Pour constituer le corpus de cette recherche, j'ai utilisé
+l'International Investment Agreements Navigator (IIA Navigator),
+une base de données développée par la Conférence des Nations
+unies sur le commerce et le développement (CNUCED).
+
+Cette plateforme répertorie les accords internationaux
+d'investissement conclus entre les États et permet d'accéder
+à différentes informations, notamment :
+
+- Les États signataires ;
+- Le type d'accord ;
+- La date de signature ;
+- La date d'entrée en vigueur ;
+- Le statut juridique de l'accord ;
+- Le texte de l'accord, lorsqu'il est disponible.
+
+Le choix de cette source repose sur son caractère institutionnel,
+son accessibilité gratuite et sa pertinence pour l'étude des
+relations internationales d'investissement.
+
+L'interface de recherche permet également de filtrer les accords
+selon les pays concernés et leur type, ce qui facilite la
+constitution d'un corpus adapté à la question de recherche.
+
+La base de données est accessible à l'adresse suivante :
+[IIA Navigator – CNUCED](https://investmentpolicy.unctad.org/international-investment-agreements).
+
+## Délimitation du corpus
+
+Afin de constituer un corpus cohérent avec la question
+de recherche, j'ai retenu plusieurs critères de sélection.
+
+**Critère géographique**
+
+L'étude porte sur les traités conclus entre les six États
+membres du Conseil de coopération du Golfe (CCG) et les
+pays africains.
+
+Les six États du Golfe concernés sont :
+
+- L'Arabie saoudite ;
+- Bahreïn ;
+- Les Émirats arabes unis ;
+- Le Koweït ;
+- Oman ;
+- Le Qatar.
+
+**Critère juridique**
+
+Seuls les traités bilatéraux d'investissement (TBI)
+ont été retenus. Les autres catégories d'accords
+internationaux d'investissement ont été exclues afin
+de garantir l'homogénéité du corpus.
+
+**Critère temporel**
+
+La période étudiée s'étend de 1966 à 2025, correspondant
+respectivement à la première et à la dernière année
+de signature observées dans le corpus constitué.
+
+**Statut juridique**
+
+Les traités ont été conservés indépendamment de leur
+statut juridique afin d'examiner non seulement leur
+signature, mais également leur situation juridique.
+
+À l'issue de la collecte et du nettoyage des données,
+le corpus final comprend 91 traités bilatéraux
+d'investissement impliquant six États du Golfe
+et 42 pays africains.
+
+## Méthode de collecte
+
+La collecte des données a été réalisée à partir de
+l'interface de recherche avancée de l'IIA Navigator.
+
+Dans un premier temps, j'ai utilisé les filtres
+géographiques correspondant à l'Afrique et au Conseil
+de coopération du Golfe. Toutefois, cette première
+recherche a produit un nombre important de résultats
+qui ne correspondaient pas tous au périmètre de l'étude.
+
+J'ai donc affiné ma stratégie de recherche en
+sélectionnant individuellement les six États du Golfe
+et en ciblant les traités bilatéraux d'investissement
+conclus avec les pays africains.
+
+Cette démarche a nécessité plusieurs vérifications
+afin de s'assurer que les parties signataires
+correspondaient effectivement aux critères
+géographiques et juridiques retenus.
+
+Les données collectées ont ensuite été transférées
+dans un environnement de travail R, à l'aide de
+Positron, afin de procéder à leur nettoyage,
+à leur structuration et à leur analyse.
+
+Cette collecte progressive illustre l'importance
+de la vérification des résultats obtenus à partir
+des filtres proposés par une base de données.
+
+## Nettoyage et préparation des données
+
+Le nettoyage et la préparation des données ont été
+réalisés avec le langage R dans l'environnement
+de développement Positron.
+
+J'ai notamment utilisé le package `dplyr` pour
+manipuler et structurer les données, ainsi que
+`stringr` pour le traitement des chaînes de caractères.
+
+Plusieurs opérations ont été effectuées :
+
+- Structuration des informations collectées ;
+- Identification des États du Golfe signataires ;
+- Identification des pays africains partenaires ;
+- Extraction de l'année de signature des traités ;
+- Vérification des valeurs manquantes ;
+- Vérification des doublons à partir des titres
+  des traités.
+
+La création des variables `pays_golfe`, `pays_afrique`
+et `annee_signature` a permis de préparer les données
+pour les analyses temporelles et géographiques.
+
+Après ces opérations, le corpus obtenu comprend
+91 observations et 11 variables.
+
+La base de données nettoyée a ensuite été exportée
+au format CSV afin de faciliter sa réutilisation
+et le partage des données.
+
+Le script R et les données sont conservés dans
+le dossier du projet afin de favoriser la
+transparence et la reproductibilité de l'analyse.
+
+Lors de la conversion des dates de signature, une particularité a été relevée concernant le traité bilatéral d'investissement entre la Mauritanie et les Émirats arabes unis. La source indique uniquement l'année 2015, sans préciser le jour ni le mois. Afin de préserver l'intégrité des données originales, la date complète a été conservée comme valeur manquante, tandis que l'année de signature a été retenue pour l'analyse temporelle.
+
+
+**Exemple de vérification des données avec R**
+
+```{r}
+#| eval: false
+
+# Dimensions de la base de données
+dim(traites_reconstruits)
+
+# Vérification des valeurs manquantes
+sum(is.na(traites_reconstruits$pays_afrique))
+
+# Vérification des doublons
+sum(duplicated(traites_reconstruits$titre))
+```
+
+# Analyse et visualisation des données
+
+L'analyse des données a été réalisée avec le langage R
+dans l'environnement Positron. Le package `dplyr` a
+permis de regrouper les observations et de calculer
+les fréquences, tandis que le package `ggplot2` a été
+utilisé pour produire les représentations graphiques.
+
+L'analyse repose sur une approche descriptive et
+exploratoire articulée autour de quatre dimensions :
+l'évolution temporelle des traités, leur répartition
+entre les États du Golfe, leur répartition entre les
+pays africains et leur statut juridique.
+
+## Évolution temporelle des traités
+
+Afin d'étudier l'évolution temporelle des traités
+bilatéraux d'investissement, j'ai regroupé les
+observations selon leur année de signature à l'aide
+de la fonction `count()` du package `dplyr`.
+
+Un diagramme en barres a ensuite été réalisé avec
+`ggplot2` afin de visualiser le nombre de traités
+signés chaque année.
+
+**Code R utilisé pour l'analyse temporelle**
+
+```{r}
+#| eval: false
+#| code-fold: true
+
+traites_par_annee <- traites_reconstruits %>%
+  count(annee_signature) %>%
+  arrange(annee_signature)
+
+ggplot(traites_par_annee,
+       aes(x = annee_signature, y = n)) +
+  geom_col(fill = "steelblue") +
+  theme_minimal()
+```
+
+![Évolution annuelle des signatures des traités bilatéraux d'investissement entre les États du Golfe et les pays africains (1966-2025).](images/evolution_temporelle.png){width=100%}
+
+## Répartition par pays du Golfe
+
+**Interprétation des résultats**
+
+L'évolution temporelle des 91 traités recensés met
+en évidence une dynamique irrégulière des signatures
+entre 1966 et 2025.
+
+Avant le milieu des années 1990, les signatures
+restent relativement peu nombreuses. Une première
+phase d'intensification apparaît entre 1999 et 2001,
+avec six traités signés chaque année.
+
+Une nouvelle dynamique est observable au cours des
+années 2010, notamment en 2017 et en 2018.
+Cette dernière année constitue le pic de la période
+étudiée, avec huit traités signés.
+
+Après 2019, une diminution du nombre annuel de
+signatures est observable dans le corpus.
+
+Ces résultats suggèrent un renforcement progressif,
+mais non linéaire, de l'encadrement juridique des
+relations économiques entre les États du Golfe
+et les pays africains.
+
+Toutefois, cette évolution ne permet pas, à elle
+seule, de conclure à une augmentation effective
+des flux d'investissements étrangers.
+
+Afin d'identifier les États du Golfe les plus
+représentés dans le corpus, j'ai regroupé les
+traités selon la variable `pays_golfe`.
+
+La fonction `count()` du package `dplyr` permet
+de calculer le nombre de traités associés à chaque
+État, tandis que `ggplot2` permet de représenter
+ces résultats sous la forme d'un diagramme en
+barres horizontales.
+
+**Code R utilisé pour la répartition par pays du Golfe**
+
+```{r}
+#| eval: false
+#| code-fold: true
+
+traites_par_golfe <- traites_reconstruits %>%
+  count(pays_golfe, sort = TRUE)
+```
+![Répartition des traités bilatéraux d'investissement par État du Golfe.](images/graphique_golfe.png){width=100%}
+
+**Interprétation des résultats**
+
+La répartition des traités met en évidence une
+forte concentration des accords au sein de
+certains États du Golfe.
+
+Les Émirats arabes unis occupent la première
+position avec 38 traités, soit 41,8 % du corpus.
+Ils sont suivis du Koweït et du Qatar, qui
+comptabilisent chacun 20 traités, soit environ
+22 % du corpus.
+
+Ces trois États représentent ensemble 85,7 %
+des traités recensés.
+
+À l'inverse, Oman, Bahreïn et l'Arabie saoudite
+présentent une représentation plus faible dans
+le corpus étudié.
+
+Cette répartition suggère une mobilisation
+différenciée des instruments juridiques
+d'investissement par les États du Golfe dans
+leurs relations avec les pays africains.
+
+Toutefois, le nombre de traités ne constitue
+pas nécessairement un indicateur du volume des
+investissements réalisés ni de l'intensité
+globale des relations économiques.
+
+## Répartition par pays africain
+
+Afin d'identifier les principaux partenaires
+africains des États du Golfe, j'ai regroupé
+les observations selon la variable `pays_afrique`.
+
+Cette analyse permet d'examiner la distribution
+géographique des traités et d'identifier les
+pays africains les plus représentés dans le corpus.
+
+La fonction `count()` du package `dplyr` a été
+utilisée pour calculer les fréquences, tandis
+que `ggplot2` a permis leur représentation
+graphique.
+
+**Code R utilisé pour la répartition par pays africain**
+
+```{r}
+#| eval: false
+#| code-fold: true
+
+traites_par_afrique <- traites_reconstruits %>%
+  count(pays_afrique, sort = TRUE)
+```
+
+![Répartition des traités bilatéraux d'investissement par pays africain.](images/graphique_afrique.png){width=100%}
+
+**Interprétation des résultats**
+
+Les résultats mettent en évidence une répartition
+géographique inégale des traités bilatéraux
+d'investissement, couvrant 42 pays africains.
+
+L'Égypte occupe la première position avec neuf
+traités, suivie du Maroc et du Soudan avec sept
+traités chacun, puis de l'Algérie avec cinq
+traités et de la Tunisie avec quatre traités.
+
+La forte représentation des pays d'Afrique du
+Nord suggère une concentration géographique
+des relations conventionnelles d'investissement.
+
+Toutefois, la présence de pays d'Afrique de
+l'Ouest et d'Afrique de l'Est, notamment la
+Mauritanie, le Sénégal, le Kenya et l'Éthiopie,
+témoigne également d'une diversification
+géographique des partenariats.
+
+Ces résultats doivent être interprétés avec
+prudence, puisque le nombre de traités ne
+renseigne pas directement sur les flux réels
+d'investissements étrangers.
+
+## Statut juridique des traités
+
+L'analyse du statut juridique des traités permet
+de distinguer les accords selon leur situation
+juridique.
+
+Cette distinction est importante, car la signature
+d'un traité ne signifie pas nécessairement son
+entrée en vigueur.
+
+Pour réaliser cette analyse, j'ai utilisé la
+variable `statut` et la fonction `count()` du
+package `dplyr`. Les résultats ont ensuite été
+représentés graphiquement à l'aide de `ggplot2`.
+
+**Code R utilisé pour l'analyse du statut juridique**
+
+```{r}
+#| eval: false
+#| code-fold: true
+
+traites_par_statut <- traites_reconstruits %>%
+  count(statut, sort = TRUE)
+```
+
+![Répartition des traités selon leur statut juridique.](images/graphique_statut.png){width=100%}
+
+**Interprétation des résultats**
+
+Parmi les 91 traités recensés, 44 sont en
+vigueur, soit 48,4 % du corpus, tandis que
+42 traités, représentant 46,2 %, ont été
+signés mais ne sont pas entrés en vigueur.
+
+Enfin, cinq traités, soit 5,5 % du corpus,
+ont pris fin.
+
+Ces résultats mettent en évidence un écart
+important entre la signature des accords
+et leur entrée en vigueur.
+
+La signature d'un traité traduit une volonté
+de formalisation des relations économiques,
+mais ne garantit pas son entrée en vigueur
+ni son application effective.
+
+Cette distinction souligne l'intérêt de
+prendre en compte le statut juridique des
+traités dans l'analyse de la diplomatie
+économique entre les États du Golfe et les
+pays africains.
+
+# Discussion
+
+## Interprétation et limites des résultats
+
+L'analyse exploratoire des 91 traités bilatéraux d'investissement permet de dégager plusieurs tendances concernant les relations économiques entre les États du Golfe et les pays africains.
+
+Sur le plan temporel, les résultats montrent une intensification des signatures à partir de la fin des années 1990, avec un pic de huit traités en 2018.
+
+Sur le plan géographique, les Émirats arabes unis, le Koweït et le Qatar occupent une place prédominante dans le corpus étudié. Du côté africain, les résultats mettent en évidence une forte représentation des pays d'Afrique du Nord, malgré une diversification des partenariats à l'échelle du continent.
+
+L'analyse du statut juridique révèle également que moins de la moitié des traités recensés sont actuellement en vigueur. Cette observation souligne l'importance de distinguer la signature des accords de leur entrée en vigueur.
+
+Ces résultats apportent des éléments de réponse à la question de recherche et permettent de mieux comprendre la dimension juridique de la diplomatie économique entre les deux régions.
+
+**Limites de la recherche**
+
+Cette étude présente néanmoins plusieurs limites.
+
+Premièrement, les résultats dépendent de la couverture et de l'actualisation de la base de données de la CNUCED, ainsi que des paramètres de recherche utilisés lors de la collecte.
+
+Deuxièmement, le nombre de traités ne permet pas de mesurer directement les flux d'investissements étrangers ni les motivations politiques des États signataires.
+
+Troisièmement, l'analyse demeure descriptive et exploratoire. Elle ne permet donc pas d'établir une relation de causalité entre la signature des traités et le développement des relations économiques.
+
+Ces limites constituent également des pistes d'approfondissement pour mes futurs travaux de recherche.
+
+## Accessibilité
+
+L'accessibilité constitue un critère important
+dans mes choix d'outils numériques.
+
+R, Positron et Quarto sont accessibles
+gratuitement, ce qui permet de réaliser un
+projet de recherche sans engager de dépenses
+supplémentaires liées à l'acquisition de
+logiciels spécialisés.
+
+La version gratuite de Mendeley m'a également
+permis d'organiser mes références bibliographiques,
+tandis que la base de données de la CNUCED est
+accessible publiquement.
+
+En tant qu'étudiante, cette accessibilité
+financière représente un avantage important
+pour la réalisation de mes travaux universitaires.
+
+## Communauté d'utilisateurs
+
+L'existence d'une communauté d'utilisateurs
+constitue un élément important dans
+l'apprentissage des outils numériques.
+
+R bénéficie d'une communauté active qui
+contribue au développement de packages,
+de tutoriels et de ressources documentaires.
+
+Les ressources pédagogiques du cours ainsi
+que les exercices réalisés sur DataCamp
+m'ont également permis de développer
+progressivement mes compétences en programmation.
+
+Cette disponibilité des ressources facilite
+l'apprentissage autonome et la résolution
+des difficultés techniques rencontrées
+au cours de la recherche.
+
+## Popularité dans le domaine
+
+Le choix des outils numériques repose également
+sur leur pertinence dans le domaine des sciences
+sociales.
+
+R est largement utilisé dans la recherche
+universitaire pour le traitement, l'analyse
+et la visualisation des données.
+
+Mendeley constitue un outil de gestion
+bibliographique adapté aux besoins des
+étudiants et des chercheurs.
+
+La CNUCED représente, quant à elle, une source
+institutionnelle de référence pour l'étude
+des accords internationaux d'investissement.
+
+La maîtrise de ces outils présente donc
+un intérêt pour la poursuite de mon parcours
+universitaire et professionnel.
+
+## Compatibilité
+
+La compatibilité entre les différents outils
+a constitué un avantage dans la réalisation
+de ce projet.
+
+L'exportation des références bibliographiques
+depuis Mendeley au format BibTeX a permis leur
+intégration dans Quarto.
+
+De même, le format CSV facilite le traitement
+des données avec R et leur réutilisation dans
+d'autres environnements.
+
+Les graphiques produits avec ggplot2 ont été
+exportés au format PNG avant d'être intégrés
+dans le document Quarto.
+
+Cette complémentarité entre les outils permet
+d'assurer une continuité entre les différentes
+étapes du processus de recherche.
+
+## Transparence et réplicabilité
+
+La transparence constitue un principe
+fondamental de la démarche scientifique.
+
+L'utilisation de R permet de documenter les
+différentes opérations effectuées sur les
+données, contrairement à certaines manipulations
+manuelles qui peuvent être difficiles à retracer.
+
+La conservation du script R, des données et
+du fichier bibliographique permet de rendre
+les différentes étapes de la recherche
+consultables.
+
+Les difficultés rencontrées lors de la
+collecte des traités m'ont également permis
+de comprendre l'importance de vérifier les
+résultats obtenus à partir des outils numériques.
+
+L'intégration d'exemples de code dans Quarto
+et la publication des fichiers sur GitHub
+visent à favoriser la transparence et la
+réplicabilité de cette recherche.
+
+## Adaptabilité et flexibilité
+
+L'adaptabilité des outils numériques constitue
+un critère particulièrement important dans
+le cadre de mon parcours universitaire.
+
+L'utilisation de R permet de modifier les
+critères d'analyse, d'ajouter de nouvelles
+observations et de produire de nouvelles
+visualisations sans reconstruire entièrement
+le projet.
+
+Quarto offre également la possibilité de
+combiner du texte, du code, des références
+bibliographiques et des représentations
+graphiques dans un même document.
+
+Ce mini-projet s'inscrit dans la continuité
+de mes intérêts de recherche sur les relations
+entre les États africains et les puissances
+du Golfe.
+
+Les compétences acquises et les données
+collectées pourront ainsi être mobilisées
+et approfondies dans le cadre de mon futur
+essai de maîtrise.
+
+# Conclusion
+
+## Bilan personnel
+
+La réalisation de ce projet m'a permis de
+mieux comprendre la place des outils numériques
+dans les différentes étapes de la recherche
+en sciences sociales.
+
+Au-delà de la production des résultats,
+j'ai pris conscience de l'importance de
+la qualité des données, de leur vérification
+et de la documentation des choix méthodologiques.
+
+Cette expérience m'a également permis de
+développer progressivement mon autonomie
+dans l'utilisation de R et de Quarto.
+
+Je retiens notamment que les outils numériques
+ne remplacent pas le jugement du chercheur,
+mais constituent des instruments permettant
+de structurer, d'approfondir et de rendre
+plus transparente sa démarche scientifique.
+
+# Références bibliographiques
+
+::: {#refs}
+:::
